@@ -1,0 +1,127 @@
+/* reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* estilo global */
+body {
+    width: 100vw;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    background: #06061f;
+    background: linear-gradient(120deg, rgba(6, 6, 31, 1) 0%, rgba(67, 0, 115, 1) 50%, rgba(0, 0, 74, 1) 100%);
+}
+
+/* titulo */
+h1 {
+    position: relative;
+    color: white;
+    font-family: "Inder", sans-serif;
+    font-weight: 700;
+    letter-spacing: 2px;
+    font-size: 3rem;
+    z-index: 1;
+}
+
+h1::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 52px;
+    width: 100%;
+    height: 6px;
+    background-color: black;
+    z-index: -1;
+}
+
+/* wrapper */
+.wrapper {
+    width: 550px;
+    height: 200px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.548);
+    border-radius: 15px;
+    background-color: transparent;
+}
+
+/* relógio */
+.relogio {
+    position: relative;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.801);
+    width: 160px;
+    height: 150px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    letter-spacing: 3px;
+}
+
+.relogio::after {
+    content: "";
+    position: absolute;
+    top: 100px;
+    width: 60%;
+    height: 1px;
+    background-color: white;
+}
+
+
+.relogio p {
+    font-size: 3rem;
+    font-family: "Orbitron", sans-serif;
+    font-weight: 400;
+}
+
+.caption {
+    font-size: 13px;
+    font-family: "Inder", sans-serif;
+    font-weight: 400;
+}
+
+/* responsivo mobile */
+@media screen and (max-width: 767px) {
+    .wrapper {
+        width: calc(100vw - 10px);
+        gap: 5px;
+        padding: 0px 5px;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+
+    h1::after {
+        top: 35px;
+    }
+
+    .relogio {
+        width: 130px;
+        height: 140px;
+    }
+
+    .relogio p {
+        font-size: 2.5rem;
+    }
+
+    .caption {
+        font-size: 10px;
+    }
+
+    .relogio::after {
+        top: 90px;
+        width: 50%;
+    }
+
+}
